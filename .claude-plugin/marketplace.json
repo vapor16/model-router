@@ -1,0 +1,5 @@
+{
+  "name": "model-router",
+  "owner": { "name": "vapor16" },
+  "plugins": [{ "name": "model-router", "source": "./" }]
+}

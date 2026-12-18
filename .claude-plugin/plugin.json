@@ -1,0 +1,1 @@
+{ "name": "model-router", "version": "0.1.0", "description": "Sceglie in automatico il modello più economico adatto a ogni task e propone la plan mode per i task complessi", "types": "./types/index.d.ts" }
